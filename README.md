@@ -1,4 +1,9 @@
-## Hi there 👋
+# Hai, saya Shahrul! 👋
+
+### 👨‍💻 Pembangun Perisian | Peminat Teknologi
+
+- 🔭 Saya sedang mengusahakan projek **[Rahsia]**
+- 🌱 Saya sedang belajar mendalami **Git & GitHub**
 
 <!--
 **mentegajari/mentegajari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
